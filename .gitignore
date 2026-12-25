@@ -1,0 +1,27 @@
+# 本地环境与解释器缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+
+# 私有配置和本地练习产物
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.pt
+*.pth
+*.safetensors
+checkpoints/
+runs/
+/leetcode/LeetCode48.zip

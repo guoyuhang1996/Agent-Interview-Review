@@ -1,0 +1,3 @@
+-r training/requirements.txt
+-r harness/requirements.txt
+-r capstone/requirements.txt
